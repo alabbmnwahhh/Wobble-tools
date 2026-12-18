@@ -1,0 +1,61 @@
+body{
+  margin: 0;
+  padding: 0;
+  color: hwb(0 100% 0%);
+  background-color: lab(0% 0 0)
+}
+
+
+.logo {
+  width: 400px;
+  height: auto;
+  position: relative;
+  right :1px;
+}
+
+.calc {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  width: 400px;
+  height: auto;
+}
+
+.calcimg {
+  padding: 0;
+  cursor: pointer;
+  width: 400px;
+  height: auto;
+}
+
+
+
+.mony {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  width: 400px;
+  height: auto;
+}
+
+.monyimg {
+  padding: 0;
+  cursor: pointer;
+  width: 400px;
+  height: auto;
+}
+
+
+.btmimg {
+  padding: 0;
+  cursor: pointer;
+  width: 400px;
+  height: auto;
+}
+.pp{
+  text-decoration: none;
+  color :white;
+  position: relative;
+}
